@@ -1,0 +1,3 @@
+Presentation Notes : 
+Electronic Health Records in USA : 83% of office-based physicians and 76% of hospitals have adopted at least basic EHR systems3
+Poneman Institute benchmark study states that, “For the first time, criminal attacks are the number one cause of data breaches in healthcare. Criminal attacks on healthcare organizations are up 125 percent compared to five years ago.” This is a concerning statistic, especially given that a survey found nearly one-quarter of patients withhold information
